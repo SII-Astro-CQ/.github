@@ -1,7 +1,5 @@
 # SII Astro CQ
 
-这里放我们和天文组一起做的代码和资料。
-
 ## 天文工具箱
 
 - [天文文献检索](https://github.com/SII-Astro-CQ/astronomy-toolkit/tree/main/qa_knowledge_mcp)用来查论文问答、建索引，也能按天整理新文献。想在本地试试，可以先跑[仓库里的例子](https://github.com/SII-Astro-CQ/astronomy-toolkit#天文知识库)。
