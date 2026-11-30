@@ -1,12 +1,9 @@
 # SII Astro CQ
 
-## 天文工具箱
+| 项目 | 用途 |
+| --- | --- |
+| [天文文献检索](https://github.com/SII-Astro-CQ/qa-knowledge-mcp) | 从论文问答里找原文段落和出处。仓库附一条可以在本地查询的引力软化示例，也提供独立的文献日报服务。 |
+| [Cosmo Agent](https://github.com/SII-Astro-CQ/cosmo-agent) | 通过 MCP 在工作站或集群运行 2LPTIC、GADGET-4、HBT+ 和 Arepo。每种软件都有参数模板和输出检查。 |
+| [恒星流知识库](https://github.com/SII-Astro-CQ/stellar-stream-kb)（需项目权限） | 按星流、观测样本和估计量查论文数据，用 StreamSculptor 比较子晕飞掠的直接积分与一阶响应。 |
 
-- [天文文献检索](https://github.com/SII-Astro-CQ/astronomy-toolkit/tree/main/qa_knowledge_mcp)用来查论文问答、建索引，也能按天整理新文献。想在本地试试，可以先跑[仓库里的例子](https://github.com/SII-Astro-CQ/astronomy-toolkit#天文知识库)。
-- [Cosmo Agent](https://github.com/SII-Astro-CQ/astronomy-toolkit/tree/main/cosmo-agent) 把 GADGET-4、Arepo、HBT+ 和 2LPTIC 接到 MCP 客户端。怎么安装、怎么配置，都写在[使用说明](https://github.com/SII-Astro-CQ/astronomy-toolkit/blob/main/cosmo-agent/docs/install_and_client.md)里。
-
-工具箱跑不起来，或者文档漏写了哪一步，可以[提个 issue](https://github.com/SII-Astro-CQ/astronomy-toolkit/issues)。
-
-## 恒星流知识库
-
-我们把不同论文里的恒星流测量整理在一起。比如两篇论文报了不同的速度弥散，可以对照它们各自用的样本和误差，再翻回原文看表格。[打开知识库（需项目权限）](https://github.com/SII-Astro-CQ/stellar-stream-kb)
+原来一起使用文献检索和模拟工具的项目，可以继续从 [Astronomy Toolkit](https://github.com/SII-Astro-CQ/astronomy-toolkit) 取出这两个仓库的固定版本。
